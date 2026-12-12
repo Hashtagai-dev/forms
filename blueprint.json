@@ -1,0 +1,24 @@
+{
+  "name": "forms",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Form and survey builder like Typeform, Tally or Formbricks: drag-and-drop questions, branching logic, one-question-at-a-time or classic layout, themes, embeds, partial responses, file uploads, spam protection, results with charts and drop-off, CSV export, webhooks and integrations. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or Next.js",
+    "NestJS",
+    "PostgreSQL"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in formbricks/formbricks, heyform/heyform, Typeform and Tally docs (logic jumps, hidden fields, partial submissions), SurveyJS, and the W3C forms accessibility tutorial (no code copied)"
+}
